@@ -3,9 +3,9 @@ Blogspace is an api that allows you to create and manage your blog posts without
 ## Endpoint -URL
 ``` https://api.blogspace.com/posts```
 
-### HTTP method 
+## HTTP method 
 POST
-## Using postman
+### Using postman
 To create a new blog pist using postman:
 1. open postman
 2. Set the request method to post
@@ -25,3 +25,38 @@ To create a new blog pist using postman:
  ```
 
 6. Click Send to submit your post
+ 
+## HTTP method
+GET
+### Using postman
+To fetch your posts from the server
+1. Open postman
+2. Set method to get
+3. Paste this url 
+``` https://api.blogspace.com/posts/(your post ID) ```
+4. Hit send 
+You will receive a JSON response showing you the post with the post Id you inputed.
+
+## HTTTP method
+PATCH
+### using postman
+To edit or update your post 
+1. open postman
+2. set method to PATCH
+3. paste this url 
+``` https://api.blogspace.com/posts/(your post Id)```
+4. Go to the Body tab - select Raw - choose JSON
+5. paste something like this sample
+``` {
+    "title":"The fall of the land(edited)"
+    "body": "updated content for the post goes here"
+} 
+```
+You can include any fields you want to update. For example just the body, title or both.
+Only the field you edited will be changed everything else stays the same.
+
+6. click send 
+You will get a response shoing the updated post.
+
+- Tip
+use PATCH only when you want to update part of your document , if you want to edit everything use PUT.
