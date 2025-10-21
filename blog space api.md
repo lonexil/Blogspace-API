@@ -59,4 +59,5 @@ Only the field you edited will be changed everything else stays the same.
 You will get a response shoing the updated post.
 
 - Tip
+
 use PATCH only when you want to update part of your document , if you want to edit everything use PUT.
