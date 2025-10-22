@@ -37,11 +37,11 @@ To fetch your posts from the server
 4. Hit send 
 You will receive a JSON response showing you the post with the post Id you inputed.
 
-## HTTTP method
+## HTTP method
 PATCH
 ### using postman
 To edit or update your post 
-1. open postman
+1. open postman 
 2. set method to PATCH
 3. paste this url 
 ``` https://api.blogspace.com/posts/(your post Id)```
@@ -61,3 +61,17 @@ You will get a response shoing the updated post.
 - Tip
 
 use PATCH only when you want to update part of your document , if you want to edit everything use PUT.
+## HTTP method
+DELETE
+### Using postman 
+To delete your post
+1. Go to postman
+2. set your method to DELETE
+3.Paste this url
+``` https://api.blogspace.com/posts/(your post Id)```
+4. Hit send 
+ Expected response 
+ ``` {} ```
+
+ - Note : once a post has been deleted , it is permanently removed and cannot be retrieved.
+ In real world API you will need authentication like (ai key or token ) before you can delete a resources.
