@@ -61,6 +61,20 @@ You will get a response shoing the updated post.
 - Tip
 
 use PATCH only when you want to update part of your document , if you want to edit everything use PUT.
+
+## HTTP method
+GET
+### Using postman
+To fetch a post
+1. Go to postman
+2. Set your method to GET
+3. Paste this URL
+``` https://.api.blogspace.com/posts/(your post id) ```
+4. Click send
+5. The response should  be 200 OK with  the post with the id number you have asked for.
+
+- Tip: If you remove the Id and just input this ``` https://.api.blogspace.com/posts``` you will get all posts not just one.
+
 ## HTTP method
 DELETE
 ### Using postman 
